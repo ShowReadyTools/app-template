@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for improving this tool. The rules are short so nobody has to police them.
+Thanks for improving this tool. The rules are short, so nobody has to police them.
 
 ## The rules
 
